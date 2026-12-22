@@ -1,0 +1,24 @@
+---
+const { title = 'Wagengruppe Schlagloch', description = 'Wagenplatz, Kultur und selbstorganisiertes Leben' } = Astro.props;
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · Wagengruppe Schlagloch</title>
+    <meta name="description" content={description} />
+    <link rel="stylesheet" href="/styles/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">SCHLAG<span>LOCH</span></a>
+      <nav aria-label="Hauptnavigation">
+        <a href="/ueber-uns">Über uns</a><a href="/aktuelles">Aktuelles</a><a href="/termine">Termine</a>
+        <a href="/dokumentation">Dokumentation</a><a href="/fotos">Fotos</a><a href="/kontakt">Kontakt</a>
+      </nav>
+    </header>
+    <main><slot /></main>
+    <footer><p>Wagengruppe Schlagloch · Selbstorganisiert, solidarisch, unkommerziell.</p></footer>
+  </body>
+</html>
