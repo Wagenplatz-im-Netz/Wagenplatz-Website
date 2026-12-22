@@ -1,6 +1,9 @@
+
 ---
 const { title = 'Wagengruppe Schlagloch', description = 'Wagenplatz, Kultur und selbstorganisiertes Leben' } = Astro.props;
+const base = import.meta.env.BASE_URL;
 ---
+
 <!doctype html>
 <html lang="de">
   <head>
@@ -8,17 +11,23 @@ const { title = 'Wagengruppe Schlagloch', description = 'Wagenplatz, Kultur und 
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} · Wagengruppe Schlagloch</title>
     <meta name="description" content={description} />
-    <link rel="stylesheet" href="/styles/site.css" />
+    <link rel="stylesheet" href={`${base}styles/site.css`} />
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="/">SCHLAG<span>LOCH</span></a>
+      <a class="brand" href={base}>SCHLAG<span>LOCH</span></a>
       <nav aria-label="Hauptnavigation">
-        <a href="/ueber-uns">Über uns</a><a href="/aktuelles">Aktuelles</a><a href="/termine">Termine</a>
-        <a href="/dokumentation">Dokumentation</a><a href="/fotos">Fotos</a><a href="/kontakt">Kontakt</a>
+        <a href={`${base}ueber-uns`}>Über uns</a>
+        <a href={`${base}aktuelles`}>Aktuelles</a>
+        <a href={`${base}termine`}>Termine</a>
+        <a href={`${base}dokumentation`}>Dokumentation</a>
+        <a href={`${base}fotos`}>Fotos</a>
+        <a href={`${base}kontakt`}>Kontakt</a>
       </nav>
     </header>
     <main><slot /></main>
-    <footer><p>Wagengruppe Schlagloch · Selbstorganisiert, solidarisch, unkommerziell.</p></footer>
+    <footer>
+      <p>Wagengruppe Schlagloch · Selbstorganisiert, solidarisch, unkommerziell.</p>
+    </footer>
   </body>
 </html>
