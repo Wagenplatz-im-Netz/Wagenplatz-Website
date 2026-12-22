@@ -1,23 +1,44 @@
+
 ---
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-const posts = (await getCollection('posts')).filter(p => !p.data.draft).sort((a,b)=>b.data.date.valueOf()-a.data.date.valueOf()).slice(0,8);
+
+const base = import.meta.env.BASE_URL;
+
+const posts = (await getCollection('posts'))
+  .filter(p => !p.data.draft)
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 8);
 ---
+
 <Base title="Wagengruppe Schlagloch">
   <section class="hero">
     <p class="eyebrow">Wagenplatz · Selbstorganisiert · Solidarisch</p>
     <h1>Ein anderes<br/><span>Zusammenleben.</span></h1>
-    <p class="intro">Wagengruppe Schlagloch — Raum für selbstorganisiertes Leben, Kultur, Austausch und Widerstand.</p>
-    <a class="button" href="/ueber-uns">Wer wir sind →</a>
+    <p class="intro">
+      Wagengruppe Schlagloch — Raum für selbstorganisiertes Leben, Kultur, Austausch und Widerstand.
+    </p>
+    <a class="button" href={`${base}ueber-uns`}>Wer wir sind →</a>
   </section>
+
   <section class="content-section">
-    <div class="section-heading"><h2>Aus dem Schlagloch</h2><a href="/aktuelles">Alle Beiträge →</a></div>
+    <div class="section-heading">
+      <h2>Aus dem Schlagloch</h2>
+      <a href={`${base}aktuelles`}>Alle Beiträge →</a>
+    </div>
+
     <div class="post-grid">
-      {posts.map(post => <article class="post-card">
-        <p class="post-date">{post.data.date.toLocaleDateString('de-DE')}</p>
-        <h3><a href={`/posts/${post.data.slug || post.slug}`}>{post.data.title}</a></h3>
-        {post.data.excerpt && <p>{post.data.excerpt}</p>}
-      </article>)}
+      {posts.map(post => (
+        <article class="post-card">
+          <p class="post-date">{post.data.date.toLocaleDateString('de-DE')}</p>
+          <h3>
+            <a href={`${base}posts/${post.data.slug || post.slug}`}>
+              {post.data.title}
+            </a>
+          </h3>
+          {post.data.excerpt && <p>{post.data.excerpt}</p>}
+        </article>
+      ))}
     </div>
   </section>
 </Base>
