@@ -18,13 +18,13 @@ const posts = (await getCollection('posts'))
     <p class="intro">
       Wagengruppe Schlagloch — Raum für selbstorganisiertes Leben, Kultur, Austausch und Widerstand.
     </p>
-    <a class="button" href={`${base}ueber-uns`}>Wer wir sind →</a>
+    <a class="button" href={`${base}/ueber-uns/`}>Wer wir sind →</a>
   </section>
 
   <section class="content-section">
     <div class="section-heading">
       <h2>Aus dem Schlagloch</h2>
-      <a href={`${base}aktuelles`}>Alle Beiträge →</a>
+      <a href={`${base}/aktuelles/`}>Alle Beiträge →</a>
     </div>
 
     <div class="post-grid">
@@ -32,7 +32,7 @@ const posts = (await getCollection('posts'))
         <article class="post-card">
           <p class="post-date">{post.data.date.toLocaleDateString('de-DE')}</p>
           <h3>
-            <a href={`${base}posts/${post.data.slug || post.slug}`}>
+            <a href={`${base}/posts/${post.data.slug || post.slug}/`}>
               {post.data.title}
             </a>
           </h3>
