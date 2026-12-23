@@ -10,15 +10,17 @@ const base = import.meta.env.BASE_URL;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} · Wagengruppe Schlagloch</title>
+    <link rel="icon" type="image/png" href={`${base}/images/logo.png`} />
     <meta name="description" content={description} />
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href={`${base}/`}>SCHLAG<span>LOCH</span></a>
+      <a class="brand" href={`${base}/`}>
+        <img src={`${base}/images/logo.png`} alt="Wagengruppe Schlagloch – Startseite" style="display:block;height:4.5rem;width:auto" />
+      </a>
       <nav aria-label="Hauptnavigation">
         <a href={`${base}/ueber-uns/`}>Über uns</a>
         <a href={`${base}/aktuelles/`}>Aktuelles</a>
-        <a href={`${base}/termine/`}>Termine</a>
         <a href={`${base}/dokumentation/`}>Dokumentation</a>
         <a href={`${base}/presse/`}>Presse</a>
         <a href={`${base}/fotos/`}>Fotos</a>
