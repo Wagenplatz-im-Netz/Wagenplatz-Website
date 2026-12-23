@@ -15,8 +15,9 @@ const base = import.meta.env.BASE_URL;
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href={`${base}/`}>
-      <img src={`${base}/images/logo-2.png`} alt="Wagengruppe Schlagloch – Startseite" style="display:block;height:4.5rem;width:auto" />
+      <a class="brand" href={`${base}/`} style="display:flex;align-items:center;gap:1rem;flex-shrink:0">
+        <img src={`${base}/images/logo-2.png`} alt="Wagengruppe Schlagloch – Startseite" style="display:block;height:4.5rem;width:auto" />
+        <img src={`${base}/images/uploads/2018/02/wagenreihe.jpg`} alt="" style="display:block;width:clamp(15rem,30vw,28rem);max-width:calc(90vw - 5rem);height:auto;mix-blend-mode:multiply" />
       </a>
       <nav aria-label="Hauptnavigation">
         <a href={`${base}/ueber-uns/`}>Über uns</a>
