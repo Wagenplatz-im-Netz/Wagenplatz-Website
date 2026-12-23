@@ -1,0 +1,42 @@
+media:
+  input: public/images/uploads
+  output: /Wagenplatz-Website/images/uploads
+content:
+  - name: beitraege
+    label: Beiträge
+    type: collection
+    path: scr/content/posts
+    view:
+      fields: [title, date, draft]
+    fields:
+      - { name: title, label: Titel, type: string, required: true }
+      - name: date
+        label: Datum
+        type: date
+        required: true
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ss"
+      - name: categories
+        label: Kategorien
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: termine, label: Termine }
+            - { value: bisher-doku, label: Dokumentation }
+            - { value: presse, label: Presse }
+            - { value: fotos, label: Fotos }
+            - { value: soli, label: Soli }
+            - { value: ueber-uns, label: Über uns }
+            - { value: unterstutzerinnen, label: "Unterstützer:innen" }
+            - { value: schlagloch, label: Schlagloch }
+            - { value: uncategorized, label: Ohne Kategorie }
+            - { value: general, label: Allgemein }
+            - { value: kontakt, label: Kontakt }
+      - { name: draft, label: Entwurf (nicht veröffentlichen), type: boolean, default: false }
+      - { name: excerpt, label: Kurztext, type: text }
+      - { name: body, label: Text, type: rich-text }
+settings:
+  content:
+    merge: true
