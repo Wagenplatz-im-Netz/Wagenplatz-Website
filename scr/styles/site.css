@@ -14,7 +14,8 @@ nav{display:flex;flex-wrap:wrap;gap:1.2rem;font-family:'Space Mono',monospace;fo
 .section-heading{display:flex;justify-content:space-between;align-items:end;gap:1rem;border-bottom:2px solid;padding-bottom:1rem;margin-bottom:2rem}.section-heading h2{font-size:2rem;letter-spacing:-.05em;margin:0}
 .post-grid{padding:0 6vw 4rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
 .content-section .post-grid{padding:0}
-.post-card{border:2px solid var(--ink);padding:1.3rem;min-height:12rem;transition:transform .15s;background:transparent}..post-card:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 #ff3b30}
+.post-card{border:2px solid var(--ink);padding:1.3rem;min-height:12rem;transition:transform .15s;background:transparent}
+.post-card:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 #ff3b30}
 .post-card h3{font-size:1.45rem;line-height:1.15;letter-spacing:-.04em;margin:.5rem 0}.post-card h3 a{text-decoration:none}.post-date{color:var(--muted)}
 .article{max-width:850px;margin:0 auto;padding:5rem 6vw}.article h1{font-size:clamp(2.8rem,7vw,6rem);line-height:.95;letter-spacing:-.07em}.article :global(img){max-width:100%;height:auto}.article p,.article li{font-size:1.12rem;line-height:1.75}.article h2,.article h3{margin-top:2em;letter-spacing:-.04em}
 .back-link{margin-top:4rem;border-top:2px solid;padding-top:1rem}
