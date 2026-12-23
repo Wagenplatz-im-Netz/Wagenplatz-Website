@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
-:root{--ink:#151515;--paper:#f2eee4;--accent:#d7ff2f;--muted:#6d6b64}
+:root{--ink:#151515;--paper:#f2eee4;--accent:#ff3b30;--muted:#6d6b64}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Space Grotesk',sans-serif}
 a{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px}
 .site-header{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding:1.1rem 5vw;border-bottom:2px solid var(--ink);background:var(--paper);position:sticky;top:0;z-index:5}
